@@ -1,15 +1,27 @@
-### Uporaba »Lokacijskega grafa«
+Uporaba »Lokacijskega grafa«
 
-Na prvi strani aplikacije, vpišemo ime javne institucije za katero želimo izvedeti informacije o transakcijah. V našem primeru bomo vpisali »UNIVERZA V LJUBLJANI, FAKULTETA ZA RAČUNALNIŠTVO IN INFORMATIKO«. Ko se naloži »lokacijski graf«, je potrebno označiti željeno obdobje, leto ter vrednost transakcij. Označili bomo »Prvo četrtletje«, leto »2003« ter vse transakcije »0 – 10000«. Izpišejo se nam trije zavihki in glede na željene podatke si pogledamo posamezen zavihek. Pod zavihkom »Osnovno«, zvemo kategorijo v katero spada, matično in davčno številko institucije. Pod zavihkom »Transakcije« lahko vidimo tok denarja med označeno institutcijo in ostalimi, ki so povezane z le-to. Pod zavihkom »Kategorije«, se nam pokažejo vse povezave ki spadajo v isto kategorijo kot označena institucija.
+1. Izberite poljubno ustanovo oz. javnofinančnega uporabnika, s tem da v iskalnik vnesete ključno besedo, matično številko, davčno številko ali šifro PU. 
+
+!https://raw.githubusercontent.com/saso285/Vojf/dev/public/img/lokacijski1.png!
+
+2. V orodni vrstici zgoraj desno lahko izberete željeni prikaz oz. prehajate med tremi vizualizacijami: lokacijski graf, kategorizirani graf ter kategorizirani graf 2. 
+
+3. Pod orodno vrstico lahko najdete tudi dodatne filtre (četrtletje, leto in velikost transakcije), ki jih lahko nastavite na poljubne vrednosti za bolj specifično iskanje. Vsi subjekti so uvrščeni v eno izmed osemnjast barvno kodiranih kategorij, ki so navedene na levi strani prikaza. Vsak javnofinančni uporabnik je tako na vizualizaciji prikazan glede na naslov/geografske koordinate ter kategorijo v katero spada.
+
+4. Aplikacija vam bo tako izrisala vizualizacijo, ki bo pokazala povezave in vozlišča povezana z izbranim subjektom in glede na dodatna filtriranja. Na levi strani prikaza so v zavihkih podani osnovni podatki o izbranem subjektu (kategorizacija, matična in davčno številka), seznam vseh transakcij subjekta (prilivi so obarvani zeleno in odlivi rdečo) ter kategorije s katerimi ima subjekt interakcije. 
+
+!https://raw.githubusercontent.com/saso285/Vojf/dev/public/img/lokacijski2.png!
 
 ***
 
-### Uporaba »Kategoriziranega grafa«
+Uporaba »Kategoriziranega grafa«
 
-Na prvi strani aplikacije, v desnem zgornjem kotu pritisnemo na gumb »Lokacijski graf« in označimo »Kategorizirani graf«. Ko se nam naloži stran s »Kategoriziranim grafom«, označimo željeno obdobje ter leto, v našem primeru bomo vpisali »UNIVERZA V LJUBLJANI, FAKULTETA ZA RAČUNALNIŠTVO IN INFORMATIKO«, označili »prvo četrtletje«, leta »2003«. Izpišejo se nam trije zavihki in glede na željene podatke si pogledamo posamezen zavihek. Pod zavihkom »Osnovno«, zvemo kategorijo v katero spada, matično in davčno številko institucije. Pod zavihkom »Transakcije« lahko vidimo tok denarja med označeno institutcijo in ostalimi, ki so povezane z le-to. Pod zavihkom »Kategorije«, se nam pokažejo vse povezave ki spadajo v isto kategorijo kot označena institucija.
+!https://raw.githubusercontent.com/saso285/Vojf/dev/public/img/kategoriziran.png!
+
+Pri kategoriziranem grafu je implementiran drugačen sistem filtriranja. Subjekti, ki presegajo mejo 500 000 EUR so izvzeti iz agregirane vsote transakcij kategorije kateri pripadajo in so na grafu in izpisku transakcij prikazani individualno, medtem ko postavka kategorije predstavlja vsoto vseh pripadajočih subjektov katerih vsota transakcij ne presega 500 000 EUR.
 
 ***
 
-### Uporaba »Kategoriziranega grafa 2«
+Uporaba »Kategoriziranega grafa 2«
 
-Na prvi strani aplikacije, v desnem zgornjem kotu pritisnemo na gumb »Lokacijski graf« in označimo »Kategorizirani graf 2«. Ko se nam naloži stran s »Kategoriziranim grafom 2«, označimo željeno obdobje, leto ter vrednosti transakcij v našem primeru bomo vpisali »UNIVERZA V LJUBLJANI, FAKULTETA ZA RAČUNALNIŠTVO IN INFORMATIKO«, označili »prvo četrtletje«, leta »2003« ter vse transakcije »0 – 10000«. Poudarijo se nam vsa vozlišča, ki so v povezavi z označeno institucijo. Poudarjena vozlišča si lahko pogledamo tudi od bližje če si graf približamo. «. Izpišejo se nam trije zavihki in glede na željene podatke si pogledamo posamezen zavihek. Pod zavihkom »Osnovno«, zvemo kategorijo v katero spada, matično in davčno številko institucije. Pod zavihkom »Transakcije« lahko vidimo tok denarja med označeno institutcijo in ostalimi, ki so povezane z le-to. Pod zavihkom »Kategorije«, se nam pokažejo vse povezave ki spadajo v isto kategorijo kot označena institucija.
+!https://raw.githubusercontent.com/saso285/Vojf/dev/public/img/kategoriziran2.png!
