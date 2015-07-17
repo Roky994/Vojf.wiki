@@ -10,7 +10,7 @@ Uporaba »Lokacijskega grafa«
 
 4. Aplikacija vam bo tako izrisala vizualizacijo, ki bo pokazala povezave in vozlišča povezana z izbranim subjektom in glede na dodatna filtriranja. Na levi strani prikaza so v zavihkih podani osnovni podatki o izbranem subjektu (kategorizacija, matična in davčno številka), seznam vseh transakcij subjekta (prilivi so obarvani zeleno in odlivi rdečo) ter kategorije s katerimi ima subjekt interakcije. 
 
-![](https://raw.githubusercontent.com/Roky994/Vojf/dev/public/img/lokacijski.2png)
+![](https://raw.githubusercontent.com/Roky994/Vojf/dev/public/img/lokacijski2.png)
 
 ***
 
